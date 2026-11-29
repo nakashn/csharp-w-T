@@ -1,0 +1,14 @@
+/Users/akashadhikari/Desktop/week3/ControlFLowErrorHandling/bin/Debug/net10.0/ControllerFLowErrorHandling
+/Users/akashadhikari/Desktop/week3/ControlFLowErrorHandling/bin/Debug/net10.0/ControllerFLowErrorHandling.deps.json
+/Users/akashadhikari/Desktop/week3/ControlFLowErrorHandling/bin/Debug/net10.0/ControllerFLowErrorHandling.runtimeconfig.json
+/Users/akashadhikari/Desktop/week3/ControlFLowErrorHandling/bin/Debug/net10.0/ControllerFLowErrorHandling.dll
+/Users/akashadhikari/Desktop/week3/ControlFLowErrorHandling/bin/Debug/net10.0/ControllerFLowErrorHandling.pdb
+/Users/akashadhikari/Desktop/week3/ControlFLowErrorHandling/obj/Debug/net10.0/ControllerFLowErrorHandling.GeneratedMSBuildEditorConfig.editorconfig
+/Users/akashadhikari/Desktop/week3/ControlFLowErrorHandling/obj/Debug/net10.0/ControllerFLowErrorHandling.AssemblyInfoInputs.cache
+/Users/akashadhikari/Desktop/week3/ControlFLowErrorHandling/obj/Debug/net10.0/ControllerFLowErrorHandling.AssemblyInfo.cs
+/Users/akashadhikari/Desktop/week3/ControlFLowErrorHandling/obj/Debug/net10.0/ControllerFLowErrorHandling.csproj.CoreCompileInputs.cache
+/Users/akashadhikari/Desktop/week3/ControlFLowErrorHandling/obj/Debug/net10.0/ControllerFLowErrorHandling.dll
+/Users/akashadhikari/Desktop/week3/ControlFLowErrorHandling/obj/Debug/net10.0/refint/ControllerFLowErrorHandling.dll
+/Users/akashadhikari/Desktop/week3/ControlFLowErrorHandling/obj/Debug/net10.0/ControllerFLowErrorHandling.pdb
+/Users/akashadhikari/Desktop/week3/ControlFLowErrorHandling/obj/Debug/net10.0/ControllerFLowErrorHandling.genruntimeconfig.cache
+/Users/akashadhikari/Desktop/week3/ControlFLowErrorHandling/obj/Debug/net10.0/ref/ControllerFLowErrorHandling.dll
